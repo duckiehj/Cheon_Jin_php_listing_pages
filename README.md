@@ -1,6 +1,6 @@
 # Jin Cheon PHP Book List
 
-This repo is for php book list assignment.
+This repo is for php book list assignment. I added 4 books using info from Amazon and connected them with PHP and MySQL. It shows all books on the home page and full book info on the details page.
 
 ## Installation 💻
 
