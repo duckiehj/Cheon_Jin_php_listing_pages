@@ -30,7 +30,7 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM books;');
                                 <?php echo $book['title']; ?>
                             </a>
                         </h3>
-                        <p><?php echo $book['author']; ?></p>
+                        <p class="author"><?php echo $book['author']; ?></p>
                         <img src="images/<?php echo $book['image']; ?>" alt="<?php echo $book['title']; ?>">
                         <p><?php echo $book['short_description']; ?></p>
                     </article>
