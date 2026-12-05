@@ -46,7 +46,7 @@ $genresResult = mysqli_query($connection, 'SELECT genres.* FROM genres JOIN book
                 <p class="author"><?php echo $book['author']; ?></p>
                 <p><?php echo $book['synopsis']; ?></p>
                 <h2>Genres</h2>
-                <ul>
+                <ul aria-label="Book Genres">
                     <?php while ($genre = mysqli_fetch_assoc($genresResult)) { ?>
                     <li><?php echo $genre['name']; ?></li>
                     <?php } ?>

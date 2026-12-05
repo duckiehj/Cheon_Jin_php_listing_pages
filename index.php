@@ -21,7 +21,7 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM books;');
         </header>
         <main class="grid-con">
             <h2 class="col-span-4 m-col-span-12">Book List</h2>
-            <ul class="col-span-4 m-col-span-12 grid-con">
+            <ul class="col-span-4 m-col-span-12 grid-con" aria-label="Book List">
                 <?php while ($book = mysqli_fetch_array($queryResult)): ?>
                 <li class="col-span-4 m-col-span-6">
                     <article>
