@@ -8,21 +8,22 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM books;');
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <title>Book Listing</title>
-</head>
-<body>
-    <header>
-        <h1>Books</h1>
-    </header>
-    <main>
-        <h2>Book List</h2>
-            <ul>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css/grid.css">
+        <link rel="stylesheet" type="text/css" href="css/main.css">
+        <title>Books</title>
+    </head>
+    <body>
+        <header class="grid-con">
+            <h1 class="col-span-4 m-col-span-12">Books</h1>
+        </header>
+        <main class="grid-con">
+            <h2 class="col-span-4 m-col-span-12">Book List</h2>
+            <ul class="col-span-4 m-col-span-12 grid-con">
                 <?php while ($book = mysqli_fetch_array($queryResult)): ?>
-                <li>
+                <li class="col-span-4 m-col-span-6">
                     <article>
                         <h3>
                             <a href="details.php?id=<?php echo $book['id']; ?>">
@@ -30,16 +31,13 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM books;');
                             </a>
                         </h3>
                         <p><?php echo $book['author']; ?></p>
-                        <img src="<?php echo $book['image']; ?>" alt="<?php echo $book['title']; ?>">
+                        <img src="images/<?php echo $book['image']; ?>" alt="<?php echo $book['title']; ?>">
                         <p><?php echo $book['short_description']; ?></p>
                     </article>
                 </li>
-                <?php endwhile; ?>   
-            </ul> 
-    </main>
-    <footer>
-
-    </footer>
-    <script src="main.js"></script>        
-</body>
+                <?php endwhile; ?>
+            </ul>
+        </main>
+        <script src="main.js"></script>
+    </body>
 </html>
