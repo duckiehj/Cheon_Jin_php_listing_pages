@@ -31,7 +31,6 @@ a {
   color: #841a4c;
 }
 
-a:focus {
-  outline: 2px solid #841a4c;
-  outline-offset: 2px;
+.author {
+  font-weight: bold;
 }

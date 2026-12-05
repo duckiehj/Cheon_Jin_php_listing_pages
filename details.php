@@ -30,27 +30,30 @@ $genresResult = mysqli_query($connection, 'SELECT genres.* FROM genres JOIN book
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" type="text/css" href="main.css">
+        <link rel="stylesheet" type="text/css" href="css/grid.css">
+        <link rel="stylesheet" type="text/css" href="css/main.css">
         <title>Books - <?php echo $book['title']; ?></title>
     </head>
     <body>
-        <header>
-            <h1><?php echo $book['title']; ?></h1>
+        <header class="grid-con">
+            <h1 class="col-span-4 m-col-span-12 l-col-span-12"><?php echo $book['title']; ?></h1>
         </header>
-        <main>
-            <p><?php echo $book['author']; ?></p>
-            <img src="<?php echo $book['image']; ?>" alt="<?php echo $book['title']; ?>">
-            <p><?php echo $book['synopsis']; ?></p>
-            <h2>Genres</h2>
-            <ul>
-                <?php while ($genre = mysqli_fetch_assoc($genresResult)) { ?>
-                <li><?php echo $genre['name']; ?></li>
-                <?php } ?>
-            </ul>
+        <main class="grid-con">
+            <div class="col-span-4 m-col-span-5 l-col-span-4">
+                <img src="images/<?php echo $book['image']; ?>" alt="<?php echo $book['title']; ?>">
+            </div>
+            <div class="col-span-4 m-col-span-7 l-col-span-8">
+                <p class="author"><?php echo $book['author']; ?></p>
+                <p><?php echo $book['synopsis']; ?></p>
+                <h2>Genres</h2>
+                <ul>
+                    <?php while ($genre = mysqli_fetch_assoc($genresResult)) { ?>
+                    <li><?php echo $genre['name']; ?></li>
+                    <?php } ?>
+                </ul>
+                <a href="index.php">Home</a>
+            </div>
         </main>
-        <footer>
-            <a href="index.php">Home</a>
-        </footer>
         <script src="main.js"></script>
     </body>
 </html>
