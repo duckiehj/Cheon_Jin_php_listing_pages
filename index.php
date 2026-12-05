@@ -12,7 +12,7 @@ $queryResult = mysqli_query($connection, 'SELECT * FROM books;');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="main.css">
-    <title>Document</title>
+    <title>Book Listing</title>
 </head>
 <body>
     <header>
